@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="70395973-2ec2-4a77-9ff0-3b4824c33471" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -299,14 +298,7 @@
       <workItem from="1794604019632" duration="1031000" />
       <workItem from="1796827146778" duration="7000" />
       <workItem from="1796827187365" duration="1000" />
-      <workItem from="1797301849092" duration="409000" />
-    </task>
-    <task id="LOCAL-00216" summary="8/17">
-      <created>1723926370499</created>
-      <option name="number" value="00216" />
-      <option name="presentableId" value="LOCAL-00216" />
-      <option name="project" value="LOCAL" />
-      <updated>1723926370499</updated>
+      <workItem from="1797301849092" duration="1346000" />
     </task>
     <task id="LOCAL-00217" summary="10/13">
       <created>1728873940063</created>
@@ -644,7 +636,14 @@
       <option name="project" value="LOCAL" />
       <updated>1794604458152</updated>
     </task>
-    <option name="localTasksCounter" value="265" />
+    <task id="LOCAL-00265" summary="12/14/26">
+      <created>1797302549436</created>
+      <option name="number" value="00265" />
+      <option name="presentableId" value="LOCAL-00265" />
+      <option name="project" value="LOCAL" />
+      <updated>1797302549436</updated>
+    </task>
+    <option name="localTasksCounter" value="266" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -673,7 +672,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="1/13" />
     <MESSAGE value="1/16" />
     <MESSAGE value="2/28" />
     <MESSAGE value="3/2" />
@@ -698,6 +696,7 @@
     <MESSAGE value="10/26/26" />
     <MESSAGE value="11/1/26" />
     <MESSAGE value="11/13/26" />
-    <option name="LAST_COMMIT_MESSAGE" value="11/13/26" />
+    <MESSAGE value="12/14/26" />
+    <option name="LAST_COMMIT_MESSAGE" value="12/14/26" />
   </component>
 </project>
